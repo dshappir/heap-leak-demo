@@ -1,0 +1,37 @@
+{
+    "name": "heap-leak-demo",
+    "version": "1.0.0",
+    "type": "module",
+    "description": "Demo Node.js app for a conference talk about debugging memory leaks",
+    "main": "index.js",
+    "scripts": {
+        "start": "node index.js",
+        "debug": "node --inspect index.js",
+        "lint": "eslint .",
+        "lint:fix": "eslint . --fix",
+        "format": "prettier --write .",
+        "format:check": "prettier --check ."
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/dshappir/heap-leak-demo.git"
+    },
+    "keywords": [],
+    "author": "Dan Shappir",
+    "license": "MIT",
+    "bugs": {
+        "url": "https://github.com/dshappir/heap-leak-demo/issues"
+    },
+    "homepage": "https://github.com/dshappir/heap-leak-demo#readme",
+    "devDependencies": {
+        "@eslint/js": "^9.39.1",
+        "eslint": "^9.39.1",
+        "eslint-config-prettier": "^10.1.8",
+        "eslint-plugin-prettier": "^5.5.4",
+        "globals": "^16.5.0",
+        "prettier": "^3.7.4"
+    },
+    "dependencies": {
+        "express": "^5.2.1"
+    }
+}
